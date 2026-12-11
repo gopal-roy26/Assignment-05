@@ -1,10 +1,28 @@
+const badgeColors = {
+  Popular: "bg-sky-50 text-sky-600",
+  Versatile: "bg-green-50 text-green-600",
+  Fast: "bg-orange-50 text-orange-600",
+  Standard: "bg-green-50 text-green-600",
+  "Top SQL": "bg-blue-50 text-blue-600",
+  Cache: "bg-red-50 text-red-600",
+  Ubiquitous: "bg-yellow-50 text-yellow-600",
+  Essential: "bg-sky-50 text-sky-600",
+  Robust: "bg-sky-50 text-sky-600",
+  Modern: "bg-cyan-50 text-cyan-600",
+  Containers: "bg-sky-50 text-sky-600",
+};
+
 function TechCard({ tech }) {
   return (
     <div className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm">
       <div className="flex items-start justify-between">
         <img src={tech.icon} alt={tech.name} className="h-10 w-10" />
         {tech.badge && (
-          <span className="rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-600">
+          <span
+            className={
+              "rounded-full px-3 py-1 text-xs font-medium " + badgeColors[tech.badge]
+            }
+          >
             {tech.badge}
           </span>
         )}
