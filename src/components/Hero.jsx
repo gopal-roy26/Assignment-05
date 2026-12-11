@@ -8,16 +8,22 @@ function Hero() {
           <h1 className="text-4xl font-extrabold text-slate-900 md:text-6xl">
             Build Your Ideal <span className="text-brand-gradient">Development Stack</span>
           </h1>
-           <p className="mx-auto mt-6 max-w-xl text-lg text-slate-500 lg:mx-0">
-  Explore frontend, backend, database, and tooling options, compare them side by side, and put together the stack that fits your next project.
-</p>
+          <p className="mx-auto mt-6 max-w-xl text-lg text-slate-500 lg:mx-0">
+            Explore frontend, backend, database, and tooling options, compare them side by side, and put together the stack that fits your next project.
+          </p>
           <div className="mt-8 flex justify-center gap-4 lg:justify-start">
-            <button className="rounded-lg bg-brand-gradient px-6 py-3 font-semibold text-white">
+            <a
+              href="#technologies"
+              className="rounded-lg bg-brand-gradient px-6 py-3 font-semibold text-white"
+            >
               Explore Technologies
-            </button>
-            <button className="rounded-lg border border-slate-200 bg-white px-6 py-3 font-semibold text-slate-700">
+            </a>
+            <a
+              href="#contact"
+              className="rounded-lg border border-slate-200 bg-white px-6 py-3 font-semibold text-slate-700"
+            >
               Learn More
-            </button>
+            </a>
           </div>
         </div>
 

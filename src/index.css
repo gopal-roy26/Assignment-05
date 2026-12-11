@@ -1,5 +1,15 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+html {
+  scroll-behavior: smooth;
+}
+
+section,
+footer {
+  scroll-margin-top: 80px;
+}
+
 body {
   font-family: "Plus Jakarta Sans", sans-serif;
 }
