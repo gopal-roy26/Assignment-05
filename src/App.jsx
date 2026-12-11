@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+ import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TechCard from "./components/TechCard";
@@ -58,7 +58,7 @@ function App() {
             </div>
 
             <div className="lg:w-72 lg:shrink-0">
-              <YourStack />
+              <YourStack stack={stack} />
             </div>
           </div>
         )}
