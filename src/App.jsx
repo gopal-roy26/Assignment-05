@@ -7,6 +7,7 @@ import YourStack from "./components/YourStack";
 function App() {
   const [technologies, setTechnologies] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [stack, setStack] = useState([]);
 
   useEffect(() => {
     fetch("/technologies.json")
@@ -16,6 +17,14 @@ function App() {
         setLoading(false);
       });
   }, []);
+
+  function handleAdd(tech) {
+    const alreadyAdded = stack.some((item) => item.id === tech.id);
+    if (alreadyAdded) {
+      return;
+    }
+    setStack([...stack, tech]);
+  }
 
   return (
     <div>
@@ -39,7 +48,12 @@ function App() {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
             <div className="grid min-w-0 flex-1 grid-cols-1 items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
               {technologies.map((tech) => (
-                <TechCard key={tech.id} tech={tech} />
+                <TechCard
+                  key={tech.id}
+                  tech={tech}
+                  onAdd={handleAdd}
+                  isAdded={stack.some((item) => item.id === tech.id)}
+                />
               ))}
             </div>
 

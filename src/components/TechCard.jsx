@@ -12,7 +12,7 @@ const badgeColors = {
   Containers: "bg-sky-50 text-sky-600",
 };
 
-function TechCard({ tech }) {
+function TechCard({ tech, onAdd, isAdded }) {
   return (
     <div className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm">
       <div className="flex items-start justify-between">
@@ -37,8 +37,16 @@ function TechCard({ tech }) {
         <span>⭐ {tech.rating}</span>
       </div>
 
-      <button className="mt-4 w-full rounded-xl bg-slate-900 py-3 font-semibold text-white">
-        Add to Stack
+      <button
+        onClick={() => onAdd(tech)}
+        disabled={isAdded}
+        className={
+          isAdded
+            ? "mt-4 w-full cursor-not-allowed rounded-xl bg-slate-200 py-3 font-semibold text-slate-500"
+            : "mt-4 w-full rounded-xl bg-slate-900 py-3 font-semibold text-white"
+        }
+      >
+        {isAdded ? "✓ Added to Stack" : "Add to Stack"}
       </button>
     </div>
   );
