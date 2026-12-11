@@ -1,4 +1,4 @@
- import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TechCard from "./components/TechCard";
@@ -24,6 +24,14 @@ function App() {
       return;
     }
     setStack([...stack, tech]);
+  }
+
+  function handleRemove(id) {
+    setStack(stack.filter((item) => item.id !== id));
+  }
+
+  function handleRemoveAll() {
+    setStack([]);
   }
 
   return (
@@ -58,7 +66,11 @@ function App() {
             </div>
 
             <div className="lg:w-72 lg:shrink-0">
-              <YourStack stack={stack} />
+              <YourStack
+                stack={stack}
+                onRemove={handleRemove}
+                onRemoveAll={handleRemoveAll}
+              />
             </div>
           </div>
         )}
