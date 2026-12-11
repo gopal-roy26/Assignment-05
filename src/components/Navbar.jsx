@@ -14,7 +14,7 @@ function Navbar() {
         <img
           src={logo}
           alt="Dev Stack"
-          className="absolute left-1/2 h-7 -translate-x-1/2 md:h-9 lg:static lg:translate-x-0"
+          className="absolute left-1/2 h-6 -translate-x-1/2 md:h-9 lg:static lg:translate-x-0"
         />
 
         <ul className="hidden items-center gap-8 lg:flex">
@@ -34,11 +34,11 @@ function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-3">
-          <button className="px-2 py-2 text-sm font-semibold text-slate-700 hover:text-pink-600 md:px-3 md:text-base">
+        <div className="flex items-center gap-1 md:gap-3">
+          <button className="px-1 py-2 text-xs font-semibold text-slate-700 hover:text-pink-600 md:px-3 md:text-base">
             Sign In
           </button>
-          <button className="rounded-full bg-pink-600 px-4 py-2 text-sm font-semibold text-white hover:bg-pink-700 md:px-6 md:text-base">
+          <button className="rounded-full bg-pink-600 px-3 py-2 text-xs font-semibold text-white hover:bg-pink-700 md:px-6 md:text-base">
             Sign Up
           </button>
         </div>
