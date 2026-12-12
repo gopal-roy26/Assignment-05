@@ -11,16 +11,16 @@ function Hero() {
           <p className="mx-auto mt-6 max-w-xl text-lg text-slate-500 lg:mx-0">
             Explore frontend, backend, database, and tooling options, compare them side by side, and put together the stack that fits your next project.
           </p>
-          <div className="mt-8 flex justify-center gap-4 lg:justify-start">
+          <div className="mt-8 flex justify-center gap-3 md:gap-4 lg:justify-start">
             <a
               href="#technologies"
-              className="rounded-lg bg-brand-gradient px-6 py-3 font-semibold text-white"
+              className="rounded-lg bg-brand-gradient px-4 py-3 text-sm font-semibold whitespace-nowrap text-white md:px-6 md:text-base"
             >
               Explore Technologies
             </a>
             <a
               href="#contact"
-              className="rounded-lg border border-slate-200 bg-white px-6 py-3 font-semibold text-slate-700"
+              className="rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm font-semibold whitespace-nowrap text-slate-700 md:px-6 md:text-base"
             >
               Learn More
             </a>
